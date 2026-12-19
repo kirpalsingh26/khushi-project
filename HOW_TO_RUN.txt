@@ -1,0 +1,62 @@
+==================================================
+  EASY GUIDE: HOW TO RUN THIS PROJECT ON ANY LAPTOP
+==================================================
+
+Follow these 4 simple steps to run the project:
+
+--------------------------------------------------
+STEP 1: Install Node.js (If you don't have it)
+--------------------------------------------------
+- Download and install Node.js from: https://nodejs.org/
+
+
+--------------------------------------------------
+STEP 2: Open Terminal / Command Prompt
+--------------------------------------------------
+- Open VS Code, or open Terminal / CMD.
+- Go inside this project folder:
+    cd "path-to-this-folder"
+
+
+--------------------------------------------------
+STEP 3: Install Project Files
+--------------------------------------------------
+Run this ONE command in your terminal:
+
+    npm run install:all
+
+
+--------------------------------------------------
+STEP 4: Start the Project!
+--------------------------------------------------
+Run this command:
+
+    npm run dev
+
+Now open your web browser (Chrome / Safari / Edge) and visit:
+👉 http://localhost:5173
+
+
+==================================================
+DEMO LOGIN DETAILS (Ready to use)
+==================================================
+Email:    admin@sms.dev
+Password: password123
+
+(Or click "Register" on the website to create your own account)
+
+
+==================================================
+OPTIONAL: Add Sample Students & Data
+==================================================
+If your database is empty and you want sample data, run:
+
+    npm run seed
+
+
+==================================================
+NEED HELP? (Quick Fixes)
+==================================================
+- If it says "database error": Make sure MongoDB is turned on, or put your MongoDB Atlas link in server/.env
+- If it says "command not found": Install Node.js and restart your terminal.
+==================================================
